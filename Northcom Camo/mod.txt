@@ -1,0 +1,11 @@
+[mod]
+name="Northcom Camo"
+id="northcom_camo"
+version="0.1.0"
+
+[autoload]
+Northcom_Camo="res://mods/Northcom_Camo/Main.gd"
+
+[updates]
+
+modworkshop=56117
